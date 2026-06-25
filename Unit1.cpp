@@ -1066,9 +1066,7 @@ int TForm1::EvaluateMove(int fromRow, int fromCol, int toRow, int toCol)
 	}
 
 	// проверяем мат
-	if (IsCheck(opponent) && !HasLegalMoves(opponent)) {
-		score += 999999;  // Максимальный бонус за мат
-	}
+
 
 	Board[fromRow][fromCol] = savedFrom;
 	Board[toRow][toCol] = savedTo;
@@ -1080,7 +1078,10 @@ int TForm1::EvaluateMove(int fromRow, int fromCol, int toRow, int toCol)
 		int targetRow = (piece.Color == White) ? toRow : (7 - toRow);
 		score += targetRow;
 	}
-
+	if (IsCheck(opponent) && !HasLegalMoves(opponent)) {
+		score += 999999;  // Максимальный бонус за мат
+        return score
+	}
 	if (MoveCount < 12 && piece.Type == Pawn)
 	{
 		if (fromCol == 3 || fromCol == 4) // d,e
