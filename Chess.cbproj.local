@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899.12.30 00:00:00.000.375,=C:\Users\Acer\Documents\Embarcadero\Studio\Projects\Project1PCH1.h</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.029,C:\Users\Acer\Documents\Embarcadero\Studio\Projects\Project1PCH1.h=C:\Users\Acer\Documents\Embarcadero\Studio\Projects\ChessPCH1.h</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.050,C:\Users\Acer\Documents\Embarcadero\Studio\Projects\Project1.cbproj=C:\Users\Acer\Documents\Embarcadero\Studio\Projects\Chess.cbproj</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.737,=C:\Users\Acer\Documents\Embarcadero\Studio\Projects\Unit1.cpp</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.142,=C:\Users\Acer\Documents\Embarcadero\Studio\Projects\Unit1.cpp</Transaction>
+    <Transaction>1899.12.30 00:00:00.000.026,=C:\Users\Acer\Documents\Embarcadero\Studio\Projects\Project1PCH1.h</Transaction>
+  </Transactions>
+</BorlandProject>
