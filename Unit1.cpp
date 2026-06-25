@@ -128,7 +128,7 @@ void TForm1::DrawBoard()
 			int y = row * cellSize;
 
 			if ((row + col) % 2 == 0)
-				buffer->Canvas->Brush->Color = (TColor)RGB(240, 217, 181);
+				buffer->Canvas->Brush->Color = (TColor)RGB(245, 217, 181);
 			else
 				buffer->Canvas->Brush->Color = (TColor)RGB(181, 136, 99);
 
